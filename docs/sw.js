@@ -1,7 +1,7 @@
 /* ByteQuiz Service Worker — PWA uchun oflayn rejim va tezkor yuklash.
    Strategiya: kesh + tarmoq poygasi. Tarmoq 2.2 soniyada javob bersa — yangi
    nusxa (va kesh yangilanadi); aks holda keshdan darhol qaytaramiz. */
-var CACHE_NAME = 'bytequiz-v3';
+var CACHE_NAME = 'bytequiz-v4';
 var NETWORK_TIMEOUT_MS = 2200;
 var ASSETS = [
     './',

@@ -53,7 +53,7 @@ Tayyor APK: `app\build\outputs\apk\debug\app-debug.apk` (shuningdek reliz va ZIP
 
 - Sof HTML + CSS + JavaScript, tashqi kutubxonalarsiz, barcha yo‘llar nisbiy.
 - `manifest.webmanifest` + ikonkalar (192, 512, maskable, apple-touch, favicon) — telefonda “Bosh ekranga qo‘shish” yoki “Ilovani o‘rnatish” orqali ilova kabi ishlaydi.
-- `sw.js` (service worker, `bytequiz-v3`) — keshdan tez yuklaydi va internet bo‘lmaganda ham ishlaydi.
+- `sw.js` (service worker, `bytequiz-v4`) — keshdan tez yuklaydi va internet bo‘lmaganda ham ishlaydi.
 - `js/data.js` — 200 ta savol, `js/device.js` — qurilma ma’lumotlarini aniqlash, `js/app.js` — ilova mantig‘i.
 
 Lokal ko‘rish:

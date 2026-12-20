@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>ByteQuiz — Dasturlash va Linux testlari</title>
+    <meta name="description" content="ByteQuiz — dasturlash va Linux bo‘yicha 200 ta savolli interaktiv test, qurilma pasporti, daraja va natijalar tahlili.">
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="color-scheme" content="light dark">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="ByteQuiz">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+    <script>
+        (function () {
+            try {
+                var t = localStorage.getItem('bq_theme');
+                if (t !== 'dark' && t !== 'light') {
+                    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                }
+                document.documentElement.setAttribute('data-theme', t);
+                var m = document.querySelector('meta[name="theme-color"]');
+                if (m) m.setAttribute('content', t === 'dark' ? '#0A0E15' : '#FFFFFF');
+            } catch (e) { /* localStorage o‘chirilgan bo‘lsa jim davom etamiz */ }
+        })();
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="backdrop" aria-hidden="true"></div>
+
+<div id="shell" data-screen="splash">
+
+    <!-- ============================== SPLASH ============================== -->
+    <section id="screen-splash" class="screen screen-splash is-active" aria-label="ByteQuiz yuklanmoqda">
+        <div class="splash-center">
+            <div class="splash-logo" id="splashLogo">
+                <span class="splash-logo-glow" aria-hidden="true"></span>
+                <div class="splash-logo-tile" aria-hidden="true">
+                    <svg class="splash-logo-art" viewBox="0 0 256 256" aria-hidden="true">
+                        <g class="logo-outlines" fill="none" stroke-linejoin="round" stroke-linecap="round">
+                                                    <path class="lo lo-blue" pathLength="100" d="M96.6,35.9 L88.5,37.2 L79.9,41 L73,46.8 L68.2,53.8 L66,59.5 L64.5,67.6 L64.4,95.1 L63.6,104 L61.6,108.9 L58,113 L54.9,114.8 L49.1,115.9 L48.4,116.5 L48.2,135.4 L48.9,136.2 L54.4,137.4 L58.1,139.4 L60.9,142.2 L63.1,146.9 L64.2,153.2 L64.2,181.2 L64.9,187.5 L67.1,196 L70.5,202.2 L76.8,209 L84.6,213.6 L93.6,216 L104.2,216.4 L105.8,215.2 L105.6,195.2 L104.8,194.5 L98.5,194.5 L93.9,193.5 L90.9,191.8 L87.9,188 L86.2,181.4 L86.2,154.1 L84.8,143.5 L80.6,134.5 L76,129.2 L72.2,126.2 L77.8,121.2 L80.4,118 L82.8,113.9 L85,107.4 L86.2,96.1 L86.2,70.8 L87.6,64.6 L89.5,61.8 L92.9,59.1 L97,57.9 L104.4,57.8 L105.6,56.9 L105.6,36.4 L104.9,35.9 Z M117.8,36.1 L117.5,56.8 L118,57.5 L147.5,57.8 L151.4,58.2 L157.2,60.1 L161.1,62.2 L168,68.6 L171.8,75 L173.8,81.5 L173.9,92.5 L172.8,97.1 L170,103.4 L161,115.4 L171.2,117 L177,119 L182.5,121.9 L183.5,121.8 L188.8,114.4 L192.6,106.2 L194.8,99.4 L196,90.4 L195.8,80.9 L193.9,71.6 L189.8,61.8 L185,54.6 L179.1,48.4 L173.8,44.2 L168.1,41 L161,38.1 L148.1,35.9 Z M105.6,73.8 L104.6,74 L100.4,78.2 L100,79.4 L114.8,94.8 L100,109.9 L100.1,110.9 L105.2,115.6 L126,94.6 Z M121.2,109.6 L121.2,115.4 L122.2,116 L146.1,116 L146.9,115.4 L146.9,109.6 L146.4,109 L122.6,108.9 Z"/>
+                                                    <path class="lo lo-orange" pathLength="100" d="M168.4,117.1 L159.4,116.4 L131.8,140.5 L126,146.9 L122.9,151.6 L119.4,159.6 L118.1,164.5 L117.2,172.1 L117.6,182.1 L138.4,182.4 L139,181.4 L139.1,169.9 L142,161.8 L147.8,155.1 L165.8,139.6 L167.4,139.2 L173.1,142 L178.9,146.9 L181.9,150.9 L185,157.8 L186.1,164.6 L185.8,170.9 L183,179 L180.9,182.5 L176.9,187 L169.8,191.9 L161.8,194.2 L149.2,194.9 L149,215.4 L149.6,216.2 L161.9,216.1 L170.5,214.6 L178.5,211.8 L187.4,206.5 L194.6,200 L200.8,191.9 L204.5,184.2 L207.1,175.1 L207.9,162.5 L206.8,155 L203.8,145.6 L198.6,136.6 L191.4,128.6 L184.2,123.2 L175.2,119.1 Z M127.4,194 L122.8,195.4 L119.5,198.1 L117.2,202.5 L117.1,207.1 L118.8,211.4 L121.8,214.4 L124.6,215.9 L129.6,216.4 L134.1,214.8 L136.8,212.2 L138.9,208.5 L139.2,204.1 L137.6,199.4 L134.8,196.1 L131.2,194.5 Z"/>
+                                                </g>
+                                                <g class="logo-fills">
+                                                    <path class="lf lf-blue" fill="#FF2749C4" d="M96.6,35.9 L88.5,37.2 L79.9,41 L73,46.8 L68.2,53.8 L66,59.5 L64.5,67.6 L64.4,95.1 L63.6,104 L61.6,108.9 L58,113 L54.9,114.8 L49.1,115.9 L48.4,116.5 L48.2,135.4 L48.9,136.2 L54.4,137.4 L58.1,139.4 L60.9,142.2 L63.1,146.9 L64.2,153.2 L64.2,181.2 L64.9,187.5 L67.1,196 L70.5,202.2 L76.8,209 L84.6,213.6 L93.6,216 L104.2,216.4 L105.8,215.2 L105.6,195.2 L104.8,194.5 L98.5,194.5 L93.9,193.5 L90.9,191.8 L87.9,188 L86.2,181.4 L86.2,154.1 L84.8,143.5 L80.6,134.5 L76,129.2 L72.2,126.2 L77.8,121.2 L80.4,118 L82.8,113.9 L85,107.4 L86.2,96.1 L86.2,70.8 L87.6,64.6 L89.5,61.8 L92.9,59.1 L97,57.9 L104.4,57.8 L105.6,56.9 L105.6,36.4 L104.9,35.9 Z M117.8,36.1 L117.5,56.8 L118,57.5 L147.5,57.8 L151.4,58.2 L157.2,60.1 L161.1,62.2 L168,68.6 L171.8,75 L173.8,81.5 L173.9,92.5 L172.8,97.1 L170,103.4 L161,115.4 L171.2,117 L177,119 L182.5,121.9 L183.5,121.8 L188.8,114.4 L192.6,106.2 L194.8,99.4 L196,90.4 L195.8,80.9 L193.9,71.6 L189.8,61.8 L185,54.6 L179.1,48.4 L173.8,44.2 L168.1,41 L161,38.1 L148.1,35.9 Z M105.6,73.8 L104.6,74 L100.4,78.2 L100,79.4 L114.8,94.8 L100,109.9 L100.1,110.9 L105.2,115.6 L126,94.6 Z M121.2,109.6 L121.2,115.4 L122.2,116 L146.1,116 L146.9,115.4 L146.9,109.6 L146.4,109 L122.6,108.9 Z"/>
+                                                    <path class="lf lf-orange" fill="#FFE3613F" d="M168.4,117.1 L159.4,116.4 L131.8,140.5 L126,146.9 L122.9,151.6 L119.4,159.6 L118.1,164.5 L117.2,172.1 L117.6,182.1 L138.4,182.4 L139,181.4 L139.1,169.9 L142,161.8 L147.8,155.1 L165.8,139.6 L167.4,139.2 L173.1,142 L178.9,146.9 L181.9,150.9 L185,157.8 L186.1,164.6 L185.8,170.9 L183,179 L180.9,182.5 L176.9,187 L169.8,191.9 L161.8,194.2 L149.2,194.9 L149,215.4 L149.6,216.2 L161.9,216.1 L170.5,214.6 L178.5,211.8 L187.4,206.5 L194.6,200 L200.8,191.9 L204.5,184.2 L207.1,175.1 L207.9,162.5 L206.8,155 L203.8,145.6 L198.6,136.6 L191.4,128.6 L184.2,123.2 L175.2,119.1 Z M127.4,194 L122.8,195.4 L119.5,198.1 L117.2,202.5 L117.1,207.1 L118.8,211.4 L121.8,214.4 L124.6,215.9 L129.6,216.4 L134.1,214.8 L136.8,212.2 L138.9,208.5 L139.2,204.1 L137.6,199.4 L134.8,196.1 L131.2,194.5 Z"/>
+                                                </g>
+                    </svg>
+                    <span class="splash-sheen"></span>
+                </div>
+            </div>
+            <h1 class="splash-brand" id="splashBrand" aria-label="ByteQuiz"></h1>
+            <p class="splash-tagline" id="splashTagline">KOD. TIZIM. NATIJA.</p>
+            <span class="splash-line" id="splashLine" aria-hidden="true"></span>
+        </div>
+        <p class="splash-footer" id="splashFooter">200 TA SAVOL&nbsp;&nbsp;•&nbsp;&nbsp;DASTURLASH VA LINUX</p>
+    </section>
+
+    <!-- ============================== ONBOARDING ============================== -->
+    <section id="screen-onboarding" class="screen screen-onboarding" hidden aria-label="Tanishtiruv">
+        <header class="onb-top">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 256 256"><use href="#i-ic_logo_clean"/></svg></span>
+                <span class="brand-name">ByteQuiz</span>
+            </div>
+            <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Mavzuni almashtirish">
+                <svg class="ic ic-20 theme-icon-sun"><use href="#i-ic_sun"/></svg>
+                <svg class="ic ic-20 theme-icon-moon"><use href="#i-ic_moon"/></svg>
+            </button>
+        </header>
+
+        <div class="onb-body" id="onbBody">
+            <div class="onb-hero" id="onbHero" aria-hidden="true">
+                <div class="hero-stage is-active" data-step="0">
+                    <span class="hero-orb"></span>
+                    <div class="hero-grid">
+                        <span class="hero-fav tilt-a"><svg class="ic"><use href="#i-ic_fav_java"/></svg></span>
+                        <span class="hero-fav tilt-b"><svg class="ic"><use href="#i-ic_fav_python"/></svg></span>
+                        <span class="hero-fav tilt-c"><svg class="ic"><use href="#i-ic_fav_linux_basics"/></svg></span>
+                        <span class="hero-fav tilt-d"><svg class="ic"><use href="#i-ic_fav_algo"/></svg></span>
+                    </div>
+                    <span class="hero-float-pill fp-1"><svg class="ic ic-14"><use href="#i-ic_code"/></svg> 200 savol</span>
+                    <span class="hero-float-pill fp-2"><svg class="ic ic-14"><use href="#i-ic_sparkles"/></svg> 8 yo‘nalish</span>
+                </div>
+                <div class="hero-stage" data-step="1">
+                    <span class="hero-orb"></span>
+                    <div class="hero-orbit">
+                        <span class="orbit-center"><svg><use href="#i-ic_3d_device"/></svg></span>
+                        <span class="orbit-chip oc-1"><svg><use href="#i-ic_3d_ram"/></svg></span>
+                        <span class="orbit-chip oc-2"><svg><use href="#i-ic_3d_storage"/></svg></span>
+                        <span class="orbit-chip oc-3"><svg><use href="#i-ic_3d_battery"/></svg></span>
+                        <span class="orbit-chip oc-4"><svg><use href="#i-ic_3d_cpu"/></svg></span>
+                    </div>
+                </div>
+                <div class="hero-stage" data-step="2">
+                    <span class="hero-orb"></span>
+                    <div class="hero-medal-wrap">
+                        <span class="hero-medal"><svg class="ic"><use href="#i-ic_trophy"/></svg></span>
+                        <span class="hero-spark hs-1"><svg class="ic ic-20"><use href="#i-ic_sparkles"/></svg></span>
+                        <span class="hero-spark hs-2"><svg class="ic ic-14"><use href="#i-ic_sparkles"/></svg></span>
+                    </div>
+                    <div class="hero-ranks"><span>Junior</span><span>Middle</span><span class="active">Senior</span><span>Tech Lead</span></div>
+                </div>
+            </div>
+
+            <div class="onb-text">
+                <span class="pill pill-kicker" id="onbKicker">1-QADAM  •  BILIM SINOVI</span>
+                <h2 id="onbTitle">200 ta test. Bitta maqsad.</h2>
+                <p id="onbDesc">Dasturlash va Linux bo‘yicha 200 ta savol — boshlang‘ichdan professional darajagacha. Har bir javobdan so‘ng izoh va daraja ko‘rsatiladi.</p>
+            </div>
+        </div>
+
+        <footer class="onb-footer" id="onbFooter">
+            <div class="onb-dots" id="onbDots" aria-hidden="true"><span class="active"></span><span></span><span></span></div>
+            <button class="btn btn-primary btn-grow" id="onbNext" type="button">
+                <span id="onbNextLabel">Keyingi</span>
+                <svg class="ic ic-20"><use href="#i-ic_arrow_right"/></svg>
+            </button>
+        </footer>
+
+        <!-- 4-qadam: shaxsiy ma’lumotlar -->
+        <div class="onb-details" id="onbDetails" hidden>
+            <header class="onb-top">
+                <button class="icon-btn" id="onbDetailsBack" type="button" aria-label="Orqaga">
+                    <svg class="ic ic-20"><use href="#i-ic_arrow_back"/></svg>
+                </button>
+                <span class="onb-step-title">4-QADAM  •  TANISHTIRUV</span>
+                <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Mavzuni almashtirish">
+                    <svg class="ic ic-20 theme-icon-sun"><use href="#i-ic_sun"/></svg>
+                    <svg class="ic ic-20 theme-icon-moon"><use href="#i-ic_moon"/></svg>
+                </button>
+            </header>
+            <div class="onb-details-body">
+                <h2>O‘zingiz haqingizda</h2>
+                <p class="onb-details-desc">Ism, familiya va yoshni kiriting — ular PROFIL bo‘limida ko‘rinadi va keyin tahrirlanadi.</p>
+                <div class="photo-row onb-photo-row">
+                    <div class="avatar" id="onbAvatar"><span>?</span><img id="onbAvatarImg" alt="Profil rasmi" hidden></div>
+                    <div class="photo-actions">
+                        <button class="btn btn-soft btn-sm" id="onbPhotoPick" type="button">
+                            <svg class="ic ic-18"><use href="#i-ic_photo"/></svg>
+                            <span id="onbPhotoPickLabel">Profil rasmini tanlash</span>
+                        </button>
+                        <button class="btn btn-ghost btn-sm" id="onbPhotoRemove" type="button" hidden>O‘chirish</button>
+                    </div>
+                    <input type="file" id="onbPhotoInput" accept="image/*" hidden>
+                </div>
+                <div class="field-row">
+                    <label class="field">
+                        <span>Ism</span>
+                        <input id="onbFirst" type="text" maxlength="30" autocomplete="given-name" placeholder="Ism">
+                    </label>
+                    <label class="field">
+                        <span>Familiya</span>
+                        <input id="onbLast" type="text" maxlength="30" autocomplete="family-name" placeholder="Familiya">
+                    </label>
+                </div>
+                <label class="field">
+                    <span>Yosh</span>
+                    <input id="onbAge" type="text" inputmode="numeric" maxlength="3" placeholder="Yosh">
+                </label>
+                <p class="field-error" id="onbDetailsError" hidden></p>
+                <p class="onb-privacy"><svg class="ic ic-16"><use href="#i-ic_shield"/></svg> Ma’lumotlar faqat shu qurilmada, ilovaning xususiy xotirasida saqlanadi.</p>
+            </div>
+            <footer class="onb-details-foot">
+                <button class="btn btn-secondary" id="onbDetailsBack2" type="button">Orqaga</button>
+                <button class="btn btn-primary btn-grow" id="onbDetailsSave" type="button">Saqlash</button>
+            </footer>
+            <button class="onb-skip" id="onbDetailsSkip" type="button">Keyinroq to‘ldirish</button>
+        </div>
+    </section>
+
+    <!-- ============================== MAIN ============================== -->
+    <section id="screen-main" class="screen screen-main" hidden aria-label="ByteQuiz asosiy ekrani">
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 256 256"><use href="#i-ic_logo_clean"/></svg></span>
+                <span class="brand-name">ByteQuiz</span>
+            </div>
+            <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Mavzuni almashtirish">
+                <svg class="ic ic-20 theme-icon-sun"><use href="#i-ic_sun"/></svg>
+                <svg class="ic ic-20 theme-icon-moon"><use href="#i-ic_moon"/></svg>
+            </button>
+        </header>
+
+        <main class="tab-content" id="tabContent">
+
+            <!-- HOME -->
+            <section id="tab-home" class="tab-page" role="tabpanel" aria-label="Home">
+                <div class="home-head">
+                    <span class="pill pill-kicker"><svg class="ic ic-14"><use href="#i-ic_device"/></svg> QURILMA PASPORTI</span>
+                    <h1 class="home-greeting" id="homeGreeting">Salom, foydalanuvchi</h1>
+                    <p class="home-sub">Telefoningiz haqidagi 8 ta muhim ma’lumot avtomatik aniqlandi. Kartalarni chapga suring.</p>
+                </div>
+
+                <div class="section-row">
+                    <h2 class="section-title">Telefon ma’lumotlari</h2>
+                    <div class="section-actions">
+                        <button class="link-btn" id="btnAllDevice" type="button">
+                            <svg class="ic ic-14"><use href="#i-ic_layers"/></svg> Barchasi
+                        </button>
+                        <span class="pager-count" id="pagerCount">1 / 8</span>
+                    </div>
+                </div>
+
+                <div class="pager-viewport" id="homePager" tabindex="0" aria-label="Telefon ma’lumotlari kartalari">
+                    <div class="pager-track" id="pagerTrack"></div>
+                </div>
+
+                <div class="pager-controls">
+                    <button class="icon-btn" id="pagerPrev" type="button" aria-label="Oldingi karta">
+                        <svg class="ic ic-22"><use href="#i-ic_chevron_left"/></svg>
+                    </button>
+                    <div class="pager-dots" id="pagerDots" role="tablist" aria-label="Karta sahifalari"></div>
+                    <button class="icon-btn" id="pagerNext" type="button" aria-label="Keyingi karta">
+                        <svg class="ic ic-22"><use href="#i-ic_chevron_right"/></svg>
+                    </button>
+                </div>
+                <p class="pager-hint" id="pagerHint">Chapga suring — operativ xotira kartasi ochiladi</p>
+
+                <button class="btn btn-primary btn-block" id="btnHomeStart" type="button">
+                    <svg class="ic ic-20"><use href="#i-ic_play"/></svg>
+                    Testlarni boshlash
+                </button>
+                <p class="home-foot">200 ta savol&nbsp; •&nbsp; 8 yo‘nalish&nbsp; •&nbsp; 15 soniya</p>
+            </section>
+
+            <!-- TESTS -->
+            <section id="tab-tests" class="tab-page" role="tabpanel" aria-label="Testlar" hidden>
+                <header class="tab-head">
+                    <div class="tab-head-icon"><svg class="ic"><use href="#i-ic_3d_cpu"/></svg></div>
+                    <div>
+                        <span class="pill pill-kicker">200 TA SAVOL</span>
+                        <h1>Testlar</h1>
+                        <p>Yo‘nalishni tanlang yoki aralash testni sinab ko‘ring.</p>
+                    </div>
+                </header>
+
+                <button class="mixed-card" id="btnMixed" type="button">
+                    <span class="mixed-icon"><svg class="ic"><use href="#i-ic_fav_mixed"/></svg></span>
+                    <span class="mixed-text">
+                        <span class="eyebrow">TEZKOR TEST</span>
+                        <strong>Aralash test</strong>
+                        <span class="mixed-desc">Barcha yo‘nalishlardan 20 ta tasodifiy savol</span>
+                        <span class="mixed-meta">20 savol  •  15 soniya</span>
+                    </span>
+                    <span class="mixed-go"><svg class="ic ic-18"><use href="#i-ic_play"/></svg></span>
+                </button>
+
+                <div class="section-row">
+                    <h2 class="section-title">Yo‘nalishlar</h2>
+                    <span class="pill pill-soft" id="testsTotalPill">8 yo‘nalish  •  200 savol</span>
+                </div>
+                <div class="tests-list" id="testsList"></div>
+            </section>
+
+            <!-- NATIJA -->
+            <section id="tab-natija" class="tab-page" role="tabpanel" aria-label="Natija" hidden>
+                <header class="tab-head">
+                    <div class="tab-head-icon gold"><svg class="ic ic-24"><use href="#i-ic_trophy"/></svg></div>
+                    <div>
+                        <h1>Natija</h1>
+                        <p>Oxirgi urinish, daraja va xatolar tahlili.</p>
+                    </div>
+                </header>
+                <div id="natijaBody" class="natija-body"></div>
+            </section>
+
+            <!-- PROFILE -->
+            <section id="tab-profile" class="tab-page" role="tabpanel" aria-label="Profil" hidden>
+                <header class="profile-head">
+                    <div class="avatar" id="profileAvatar"><span id="profileInitial">F</span><img id="profileAvatarImg" alt="Profil rasmi" hidden></div>
+                    <div class="profile-head-text">
+                        <h1 id="profileName">Foydalanuvchi</h1>
+                        <p id="profileAge">Yosh ko‘rsatilmagan</p>
+                    </div>
+                </header>
+                <p class="profile-sub">Shaxsiy ma’lumotlar, statistika va sozlamalar</p>
+
+                <div class="stats-grid">
+                    <div class="stat-card"><strong id="statAttempts">0</strong><span>Urinishlar</span></div>
+                    <div class="stat-card"><strong id="statBest">—</strong><span>Eng yaxshi</span></div>
+                    <div class="stat-card"><strong id="statCorrect">0</strong><span>To‘g‘ri</span></div>
+                    <div class="stat-card"><strong id="statAverage">—</strong><span>O‘rtacha</span></div>
+                </div>
+
+                <div class="section-row">
+                    <h2 class="section-label"><svg class="ic ic-16"><use href="#i-ic_nav_profile"/></svg> SHAXSIY MA’LUMOTLAR</h2>
+                </div>
+                <div class="card profile-form">
+                    <div class="photo-row">
+                        <div class="avatar avatar-sm" id="formAvatar"><span id="formInitial">F</span><img id="formAvatarImg" alt="" hidden></div>
+                        <div class="photo-actions">
+                            <button class="btn btn-soft btn-sm" id="btnPhotoPick" type="button">
+                                <svg class="ic ic-18"><use href="#i-ic_photo"/></svg>
+                                <span id="btnPhotoPickLabel">Rasm tanlash</span>
+                            </button>
+                            <button class="btn btn-ghost btn-sm" id="btnPhotoRemove" type="button" hidden>O‘chirish</button>
+                        </div>
+                        <input type="file" id="profilePhotoInput" accept="image/*" hidden>
+                    </div>
+                    <div class="field-row">
+                        <label class="field">
+                            <span>Ism</span>
+                            <input id="inpFirst" type="text" maxlength="30" autocomplete="given-name" placeholder="Ism">
+                        </label>
+                        <label class="field">
+                            <span>Familiya</span>
+                            <input id="inpLast" type="text" maxlength="30" autocomplete="family-name" placeholder="Familiya">
+                        </label>
+                    </div>
+                    <label class="field">
+                        <span>Yosh</span>
+                        <input id="inpAge" type="text" inputmode="numeric" maxlength="3" placeholder="Yosh">
+                    </label>
+                    <p class="field-hint">Ism va familiya 2–30 ta harfdan, yosh 5–120 oralig‘ida bo‘lishi kerak.</p>
+                    <p class="field-error" id="profileError" hidden></p>
+                    <button class="btn btn-primary btn-block" id="btnProfileSave" type="button">Saqlash</button>
+                </div>
+
+                <div class="section-row">
+                    <h2 class="section-label"><svg class="ic ic-16"><use href="#i-ic_sliders"/></svg> SOZLAMALAR</h2>
+                </div>
+                <div class="card settings-card">
+                    <button class="setting-row" id="rowTheme" type="button">
+                        <span class="setting-icon">
+                            <svg class="ic ic-20 theme-icon-sun"><use href="#i-ic_sun"/></svg>
+                            <svg class="ic ic-20 theme-icon-moon"><use href="#i-ic_moon"/></svg>
+                        </span>
+                        <span class="setting-text">
+                            <strong>Mavzu</strong>
+                            <small id="themeValue">Yorug‘ rejim  •  Toza oq</small>
+                        </span>
+                        <span class="setting-trail"><span class="theme-chip" id="themeChip">Midnight</span></span>
+                    </button>
+                    <button class="setting-row" id="rowDeviceInfo" type="button">
+                        <span class="setting-icon plain"><svg class="ic ic-36"><use href="#i-ic_3d_device"/></svg></span>
+                        <span class="setting-text">
+                            <strong>Qurilma ma’lumotlari</strong>
+                            <small>Barcha aniqlangan parametrlar ro‘yxati</small>
+                        </span>
+                        <span class="setting-trail"><svg class="ic ic-20"><use href="#i-ic_chevron_right"/></svg></span>
+                    </button>
+                    <button class="setting-row" id="rowInstall" type="button">
+                        <span class="setting-icon"><svg class="ic ic-20"><use href="#i-ic_sparkles"/></svg></span>
+                        <span class="setting-text">
+                            <strong>Ilovani o‘rnatish</strong>
+                            <small>Telefon ekraniga qo‘shish (PWA)</small>
+                        </span>
+                        <span class="setting-trail"><svg class="ic ic-20"><use href="#i-ic_chevron_right"/></svg></span>
+                    </button>
+                    <button class="setting-row danger" id="rowReset" type="button">
+                        <span class="setting-icon"><svg class="ic ic-20"><use href="#i-ic_trash"/></svg></span>
+                        <span class="setting-text">
+                            <strong>Natijalarni tozalash</strong>
+                            <small>Tarix, rekord va xatolar tahlilini o‘chirish</small>
+                        </span>
+                        <span class="setting-trail"><svg class="ic ic-20"><use href="#i-ic_chevron_right"/></svg></span>
+                    </button>
+                </div>
+                <p class="profile-version">ByteQuiz 1.0  •  200 ta savol  •  Dasturlash va Linux</p>
+            </section>
+        </main>
+
+        <nav class="bottom-nav" id="bottomNav" aria-label="Asosiy bo‘limlar">
+            <div class="nav-indicator" id="navIndicator" aria-hidden="true"></div>
+            <div class="nav-row" id="navRow" role="tablist" aria-label="Bo‘limlar">
+                <button class="nav-item active" type="button" role="tab" data-tab="0" aria-selected="true">
+                    <svg class="ic"><use href="#i-ic_nav_home"/></svg><span>HOME</span>
+                </button>
+                <button class="nav-item" type="button" role="tab" data-tab="1" aria-selected="false" tabindex="-1">
+                    <svg class="ic"><use href="#i-ic_nav_tests"/></svg><span>TESTLAR</span>
+                </button>
+                <button class="nav-item" type="button" role="tab" data-tab="2" aria-selected="false" tabindex="-1">
+                    <svg class="ic"><use href="#i-ic_nav_result"/></svg><span>NATIJA</span>
+                </button>
+                <button class="nav-item" type="button" role="tab" data-tab="3" aria-selected="false" tabindex="-1">
+                    <svg class="ic"><use href="#i-ic_nav_profile"/></svg><span>PROFIL</span>
+                </button>
+            </div>
+        </nav>
+    </section>
+
+    <!-- ============================== QUIZ ============================== -->
+    <section id="screen-quiz" class="screen screen-quiz" hidden aria-label="Viktorina">
+        <header class="quiz-top">
+            <button class="icon-btn" id="quizClose" type="button" aria-label="Viktorinadan chiqish">
+                <svg class="ic ic-20"><use href="#i-ic_close"/></svg>
+            </button>
+            <div class="quiz-title-wrap">
+                <span id="quizTitle">Aralash test</span>
+                <span id="quizSub">15 soniya  •  har savol</span>
+            </div>
+            <div class="timer-badge" id="quizTimerBadge">
+                <svg class="ic ic-18"><use href="#i-ic_timer"/></svg>
+                <span id="quizTimer">15s</span>
+            </div>
+        </header>
+
+        <div class="quiz-scroll" id="quizScroll">
+            <div class="hud-row">
+                <div class="hud-box"><span class="hud-label">BALL</span><strong id="quizScore">0</strong></div>
+                <div class="hud-box"><span class="hud-label">SERIYA</span><strong id="quizStreak">0</strong></div>
+                <div class="hud-box"><span class="hud-label">SAVOL</span><strong id="quizCounter">1 / 20</strong></div>
+            </div>
+            <div class="progress"><div class="progress-fill" id="quizProgress"></div></div>
+
+            <article class="card quiz-card" id="quizCard">
+                <div class="quiz-timer-track" aria-hidden="true"><div class="quiz-timer-fill" id="quizTimerFill"></div></div>
+                <div class="question-badge" id="quizBadge">
+                    <svg class="ic ic-20"><use id="quizBadgeIcon" href="#i-ic_fav_mixed"/></svg>
+                    <span id="quizBadgeText">Aralash test</span>
+                </div>
+                <h2 class="quiz-question" id="quizQuestion">Savol yuklanmoqda…</h2>
+                <div class="options" id="quizOptions"></div>
+            </article>
+
+            <div class="explanation-card" id="quizExplanation" hidden>
+                <div class="explain-head">
+                    <span class="feedback-icon ok" id="feedbackIcon"><svg class="ic ic-20"><use id="feedbackIconUse" href="#i-ic_check"/></svg></span>
+                    <div class="explain-titles">
+                        <strong id="feedbackTitle">To‘g‘ri javob!</strong>
+                        <span id="pointsEarned">+150 ball</span>
+                    </div>
+                </div>
+                <p class="correct-hint" id="correctAnswerHint" hidden>To‘g‘ri javob: B</p>
+                <p class="explain-text" id="explainText"></p>
+                <button class="btn btn-primary btn-block" id="btnQuizNext" type="button">
+                    <span id="btnQuizNextLabel">Keyingi savol</span>
+                    <svg class="ic ic-20"><use href="#i-ic_arrow_right"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================== DEVICE DETAILS SHEET ============================== -->
+    <div id="sheet-device" class="sheet" hidden>
+        <div class="sheet-backdrop" data-close-sheet="1"></div>
+        <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+            <div class="sheet-grab" aria-hidden="true"></div>
+            <header class="sheet-head">
+                <div>
+                    <span class="pill pill-kicker">QURILMA PASPORTI</span>
+                    <h2 id="sheetTitle">Barcha qurilma ma’lumotlari</h2>
+                </div>
+                <button class="icon-btn" id="sheetClose" type="button" aria-label="Yopish">
+                    <svg class="ic ic-20"><use href="#i-ic_close"/></svg>
+                </button>
+            </header>
+            <div class="sheet-body" id="sheetBody"></div>
+            <footer class="sheet-foot">
+                <button class="btn btn-secondary" id="sheetRefresh" type="button">
+                    <svg class="ic ic-18"><use href="#i-ic_refresh"/></svg> Yangilash
+                </button>
+                <button class="btn btn-primary" id="sheetCopy" type="button">
+                    <svg class="ic ic-18"><use href="#i-ic_layers"/></svg> Nusxalash
+                </button>
+            </footer>
+        </div>
+    </div>
+
+    <!-- ============================== MODAL & TOAST ============================== -->
+    <div id="modalRoot" class="modal-root" hidden></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <div id="rippleRoot" aria-hidden="true"></div>
+</div>
+
+<noscript>
+    <div style="position:fixed;inset:0;display:grid;place-items:center;background:#fff;color:#111;padding:24px;text-align:center;font-family:sans-serif;z-index:99999">
+        ByteQuiz ishlashi uchun brauzeringizda JavaScript yoqilgan bo‘lishi kerak.
+    </div>
+</noscript>
+
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/device.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ByteQuiz</string>
+
+    <!-- Umumiy -->
+    <string name="count_ta">%1$d ta</string>
+    <string name="best_empty">—</string>
+    <string name="cancel">Bekor qilish</string>
+
+    <!-- Splash -->
+    <string name="splash_brand">ByteQuiz</string>
+    <string name="splash_tagline">KOD. TIZIM. NATIJA.</string>
+    <string name="splash_footer">200 TA SAVOL  •  DASTURLASH VA LINUX</string>
+
+    <!-- Onboarding -->
+    <string name="onb_kicker_1">1-QADAM  •  BILIM SINOVI</string>
+    <string name="onb_kicker_2">2-QADAM  •  QURILMA PASPORTI</string>
+    <string name="onb_kicker_3">3-QADAM  •  NATIJA VA DARAJA</string>
+    <string name="onb_title_1">200 ta test. Bitta maqsad.</string>
+    <string name="onb_title_2">Telefoningiz — o‘quv laboratoriyangiz.</string>
+    <string name="onb_title_3">Xatolaringiz — eng yaxshi ustoz.</string>
+    <string name="onb_desc_1">Dasturlash va Linux bo‘yicha 200 ta savol — boshlang‘ichdan professional darajagacha. Har bir javobdan so‘ng izoh va daraja ko‘rsatiladi.</string>
+    <string name="onb_desc_2">Qurilma nomi, operativ xotira, doimiy xotira, batareya, protsessor, ekran, tarmoq va til avtomatik aniqlanadi. HOME bo‘limida 8 ta suvli shisha kartani chapga surib ko‘ring.</string>
+    <string name="onb_desc_3">Har testdan so‘ng to‘g‘ri javoblar soni, foiz, daraja va xatolar tahlili ko‘rsatiladi. Xatolarni qayta ishlab, Senior yoki Tech Lead darajasiga chiqing.</string>
+    <string name="onb_next">Keyingi</string>
+    <string name="onb_start">Boshlash</string>
+
+    <!-- HOME: qurilma pasporti -->
+    <string name="home_greeting">Salom, %1$s</string>
+    <string name="device_manufacturer">%1$s  •  %2$s</string>
+    <string name="device_android_chip">Android %1$s</string>
+    <string name="device_android_row">Android %1$s</string>
+    <string name="usage_sub">%1$d%% band  •  %2$s bo‘sh</string>
+    <string name="battery_sub_charging">Quvvatlanmoqda  •  %1$d yadro</string>
+    <string name="battery_sub_discharging">Batareyada  •  %1$d yadro</string>
+    <string name="battery_status_charging">Quvvatlanmoqda</string>
+    <string name="battery_status_discharging">Batareyada</string>
+    <string name="cores_count">%1$d ta</string>
+    <string name="cpu_cores_value">%1$d yadro</string>
+    <string name="cpu_sub">%1$s  •  %2$d-bit  •  %3$d yadro</string>
+    <string name="px_value">%1$d px</string>
+    <string name="dpi_value">%1$d dpi</string>
+    <string name="network_vpn_on">VPN faol</string>
+    <string name="network_active">Ulanish faol</string>
+    <string name="network_offline">Oflayn</string>
+    <string name="network_vpn_on_row">Yoqilgan</string>
+    <string name="network_vpn_off_row">O‘chirilgan</string>
+    <string name="system_sub">%1$s  •  %2$s</string>
+    <string name="system_patch_chip">Yamoq: %1$s</string>
+    <string name="pager_count">%1$d / 8</string>
+    <string name="pager_hint_0">Chapga suring — operativ xotira kartasi ochiladi</string>
+    <string name="pager_hint_1">Chapga suring — doimiy xotira kartasi ochiladi</string>
+    <string name="pager_hint_2">Chapga suring — batareya kartasi ochiladi</string>
+    <string name="pager_hint_3">Chapga suring — protsessor kartasi ochiladi</string>
+    <string name="pager_hint_4">Chapga suring — ekran kartasi ochiladi</string>
+    <string name="pager_hint_5">Chapga suring — tarmoq kartasi ochiladi</string>
+    <string name="pager_hint_6">Chapga suring — tizim va til kartasi ochiladi</string>
+    <string name="pager_hint_7">Boshiga qaytish uchun o‘ngga suring</string>
+
+    <!-- TESTS -->
+    <string name="mixed_test_title">Aralash test</string>
+    <string name="cat_count_pill">%1$d savol</string>
+    <string name="cat_meta">Boshlang‘ich %1$d  •  O‘rta %2$d  •  Yuqori %3$d</string>
+    <string name="cat_meta_plain">%1$d ta savol  •  %2$d ta mavzu</string>
+
+    <!-- Viktorina -->
+    <string name="timer_format">%1$ds</string>
+    <string name="question_counter">%1$d / %2$d</string>
+    <string name="btn_next">Keyingi savol</string>
+    <string name="btn_show_result">Natijani ko‘rish</string>
+    <string name="feedback_correct">To‘g‘ri javob!</string>
+    <string name="feedback_wrong">Noto‘g‘ri javob</string>
+    <string name="feedback_timeout">Vaqt tugadi!</string>
+    <string name="points_earned">+%1$d ball</string>
+    <string name="points_zero">+0 ball</string>
+    <string name="correct_answer_is">To‘g‘ri javob: %1$s</string>
+    <string name="exit_quiz_title">Viktorinadan chiqish?</string>
+    <string name="exit_quiz_message">Javoblaringiz saqlanmaydi. Rostdan ham chiqishni xohlaysizmi?</string>
+    <string name="exit_quiz_confirm">Chiqish</string>
+    <string name="exit_quiz_stay">Davom etish</string>
+
+    <!-- Natija -->
+    <string name="result_accuracy_label">aniqlik</string>
+    <string name="result_rank_kicker">SIZNING DARAJANGIZ</string>
+    <string name="rank_junior">Junior</string>
+    <string name="rank_middle">Middle</string>
+    <string name="rank_senior">Senior</string>
+    <string name="rank_tech_lead">Tech Lead</string>
+    <string name="rank_junior_desc">Asoslar mustahkamlanmoqda. Har bir xato — yangi bilim!</string>
+    <string name="rank_middle_desc">Yaxshi natija! Yana bir oz mashq bilan Senior darajasiga chiqasiz.</string>
+    <string name="rank_senior_desc">Ajoyib! Siz yuqori darajadagi mutaxassissiz.</string>
+    <string name="rank_tech_lead_desc">Zo‘r! Haqiqiy texnik yetakchi darajasidasiz.</string>
+    <string name="result_summary">%1$d ta savoldan %2$d tasiga to‘g‘ri javob berdingiz.</string>
+    <string name="record_new_first">Birinchi natijangiz rekord sifatida saqlandi!</string>
+    <string name="record_new">Yangi shaxsiy rekord o‘rnatildi!</string>
+    <string name="record_details">Eng yaxshi natija: %1$d%% • %2$d ball</string>
+    <string name="history_count">%1$d ta urinish</string>
+    <string name="history_title">%1$s  •  %2$d/%3$d</string>
+    <string name="history_meta">%1$s  •  %2$d ball  •  %3$d seriya</string>
+    <string name="result_date_format">%1$s</string>
+
+    <!-- Xatolar tahlili -->
+    <string name="review_title">Xatolar tahlili</string>
+    <string name="review_none_title">Xatolar yo‘q</string>
+    <string name="review_none_message">Barcha savollarga to‘g‘ri javob berdingiz. Ajoyib natija!</string>
+    <string name="review_index">%1$d-SAVOL  •  %2$s</string>
+    <string name="review_your">Sizning javobingiz: %1$s — %2$s</string>
+    <string name="review_your_timeout">Sizning javobingiz: javob berilmadi (vaqt tugadi)</string>
+    <string name="review_correct">To‘g‘ri javob: %1$s — %2$s</string>
+    <string name="close">Yopish</string>
+
+    <!-- PROFILE -->
+    <string name="theme_dark_value">Qorong‘i rejim  •  Midnight</string>
+    <string name="theme_light_value">Yorug‘ rejim  •  Toza oq</string>
+    <string name="theme_action_to_dark">Midnight</string>
+    <string name="theme_action_to_light">Oq rejim</string>
+    <string name="reset_title">Natijalarni tozalash</string>
+    <string name="reset_message">Barcha natijalar, urinishlar tarixi va xatolar tahlili o‘chiriladi. Davom etasizmi?</string>
+    <string name="reset_confirm">Tozalash</string>
+    <string name="reset_done">Barcha natijalar tozalandi</string>
+    <string name="restart_category">Yana bir bor urinish</string>
+    <string name="restart_mixed">Yana aralash test</string>
+
+    <!-- Onboarding: shaxsiy ma‘lumotlar -->
+    <string name="onb_details_kicker">4-QADAM  •  TANISHTIRUV</string>
+    <string name="onb_details_title">O‘zingiz haqingizda</string>
+    <string name="onb_details_desc">Ism, familiya va yoshni kiriting — ular PROFIL bo‘limida ko‘rinadi va keyin tahrirlanadi.</string>
+    <string name="onb_details_first_hint">Ism</string>
+    <string name="onb_details_last_hint">Familiya</string>
+    <string name="onb_details_age_hint">Yosh</string>
+    <string name="onb_details_photo_pick">Profil rasmini tanlash</string>
+    <string name="onb_details_back">Orqaga</string>
+    <string name="onb_details_submit">Saqlash</string>
+    <string name="onb_details_privacy">Ma‘lumotlar faqat shu qurilmada, ilovaning xususiy xotirasida saqlanadi.</string>
+    <string name="onb_photo_cd">Profil rasmi</string>
+
+    <!-- PROFILE: shaxsiy ma‘lumotlar va rasm -->
+    <string name="profile_subtitle">Shaxsiy ma‘lumotlar, statistika va sozlamalar</string>
+    <string name="profile_default_name">Foydalanuvchi</string>
+    <string name="profile_age_empty">Yosh ko‘rsatilmagan</string>
+    <string name="profile_age_value">%1$d yosh</string>
+    <string name="profile_photo_pick">Rasm tanlash</string>
+    <string name="profile_photo_change">Rasmni almashtirish</string>
+    <string name="profile_photo_remove">O‘chirish</string>
+    <string name="profile_personal_label">SHAXSIY MA‘LUMOTLAR</string>
+    <string name="profile_personal_hint">Ism va familiya 2–30 ta harfdan, yosh 5–120 oralig‘ida bo‘lishi kerak.</string>
+    <string name="profile_save">Saqlash</string>
+    <string name="profile_saved">Ma‘lumotlar saqlandi</string>
+    <string name="profile_photo_updated">Profil rasmi yangilandi</string>
+    <string name="profile_photo_removed">Profil rasmi o‘chirildi</string>
+    <string name="profile_photo_error">Rasmni yuklab bo‘lmadi. Boshqa rasm tanlab ko‘ring.</string>
+    <string name="profile_photo_busy">Rasm yuklanmoqda…</string>
+    <string name="err_first_name_empty">Ismni kiriting (kamida 2 ta harf)</string>
+    <string name="err_first_name_chars">Ismda faqat harflar bo‘lishi mumkin</string>
+    <string name="err_last_name_empty">Familiyani kiriting (kamida 2 ta harf)</string>
+    <string name="err_last_name_chars">Familiyada faqat harflar bo‘lishi mumkin</string>
+    <string name="err_age_invalid">Yoshni 5 dan 120 gacha kiriting</string>
+
+    <!-- Barcha qurilma ma‘lumotlari -->
+    <string name="all_device_button">Barchasi</string>
+    <string name="all_device_title">Barcha qurilma ma‘lumotlari</string>
+    <string name="all_device_subtitle">Telefon haqidagi to‘liq pasport</string>
+    <string name="all_device_updated">Yangilandi: %1$s</string>
+    <string name="all_device_note">Ma‘lumotlar tizim interfeyslari orqali avtomatik aniqlandi. Qurilma qo‘llab-quvvatlamagan maydonlar «—» belgisi bilan ko‘rsatiladi.</string>
+    <string name="all_device_refresh">Yangilash</string>
+    <string name="all_device_refreshed">Qurilma ma‘lumotlari yangilandi</string>
+    <string name="ad_empty">—</string>
+    <string name="ad_group_device">QURILMA</string>
+    <string name="ad_group_memory">XOTIRA</string>
+    <string name="ad_group_battery">BATAREYA</string>
+    <string name="ad_group_cpu">PROTSESSOR</string>
+    <string name="ad_group_display">EKRAN</string>
+    <string name="ad_group_network">TARMOQ</string>
+    <string name="ad_group_system">TIZIM, TIL VA VAQT</string>
+    <string name="ad_device_name">Qurilma nomi</string>
+    <string name="ad_manufacturer">Ishlab chiqaruvchi</string>
+    <string name="ad_model">Model</string>
+    <string name="ad_device_code">Qurilma kodi</string>
+    <string name="ad_product">Mahsulot kodi</string>
+    <string name="ad_android_version">Android versiyasi</string>
+    <string name="ad_ram_total">Operativ xotira (jami)</string>
+    <string name="ad_ram_available">Bo‘sh operativ xotira</string>
+    <string name="ad_ram_used">Band operativ xotira</string>
+    <string name="ad_ram_percent">Operativ xotira bandligi</string>
+    <string name="ad_storage_total">Doimiy xotira (jami)</string>
+    <string name="ad_storage_available">Bo‘sh doimiy xotira</string>
+    <string name="ad_storage_used">Band doimiy xotira</string>
+    <string name="ad_storage_percent">Doimiy xotira bandligi</string>
+    <string name="ad_battery_level">Quvvat darajasi</string>
+    <string name="ad_battery_status">Holati</string>
+    <string name="ad_battery_health">Batareya sog‘lig‘i</string>
+    <string name="ad_battery_temp">Harorat</string>
+    <string name="ad_battery_voltage">Kuchlanish</string>
+    <string name="ad_battery_tech">Texnologiya</string>
+    <string name="ad_cpu_cores">Yadrolar soni</string>
+    <string name="ad_cpu_arch">Arxitektura</string>
+    <string name="ad_cpu_abi">ABI</string>
+    <string name="ad_cpu_hardware">Apparat (hardware)</string>
+    <string name="ad_cpu_bits">Bitligi</string>
+    <string name="ad_display_resolution">Rezolyutsiya</string>
+    <string name="ad_display_width">Kenglik</string>
+    <string name="ad_display_height">Balandlik</string>
+    <string name="ad_display_density">Zichlik (DPI)</string>
+    <string name="ad_display_density_name">Zichlik toifasi</string>
+    <string name="ad_display_refresh">Yangilanish tezligi</string>
+    <string name="ad_network_type">Tarmoq turi</string>
+    <string name="ad_network_state">Internet holati</string>
+    <string name="ad_network_vpn">VPN</string>
+    <string name="ad_network_available">Tarmoq mavjudligi</string>
+    <string name="ad_language">Til</string>
+    <string name="ad_region">Mintaqa</string>
+    <string name="ad_locale">Locale (to‘liq)</string>
+    <string name="ad_timezone">Vaqt zonasi</string>
+    <string name="ad_security_patch">Xavfsizlik patchi</string>
+    <string name="ad_percent_value">%1$d%%</string>
+    <string name="ad_bits_value">%1$d-bit</string>
+    <string name="ad_available">Mavjud</string>
+    <string name="ad_unavailable">Mavjud emas</string>
+</resources>

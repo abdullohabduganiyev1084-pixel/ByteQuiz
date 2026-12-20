@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ByteQuiz barcha foydalanuvchi ma'lumotlarini (profil, natijalar, rasm) faqat
+  qurilmaning xususiy xotirasida saqlaydi. Zaxira nusxalash butunlay taqiqlanadi.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="." />
+    <exclude domain="file" path="." />
+    <exclude domain="database" path="." />
+    <exclude domain="external" path="." />
+    <exclude domain="root" path="." />
+</full-backup-content>

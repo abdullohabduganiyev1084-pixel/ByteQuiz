@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Yorug‘ rejim: toza oq, qora matn, neytral kulrang chegaralar -->
+    <color name="app_bg">#FFFFFFFF</color>
+    <color name="bg_dark">#FFFFFFFF</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="card_bg_alt">#F4F5F7</color>
+    <color name="card_bg_muted">#F7F8FA</color>
+
+    <!-- Suyuq shisha kartalar -->
+    <color name="glass_card">#FCFCFD</color>
+    <color name="glass_card_stroke">#E2E6EC</color>
+    <color name="glass_sheen_top">#CCFFFFFF</color>
+    <color name="glass_sheen_bottom">#00FFFFFF</color>
+    <color name="glass_orb_center">#66D6DDE8</color>
+    <color name="glass_orb_edge">#00D6DDE8</color>
+    <color name="glass_control_bg">#FFFFFFFF</color>
+    <color name="glass_control_stroke">#E2E6EC</color>
+    <color name="stage_top">#F8F9FB</color>
+    <color name="stage_bottom">#ECEFF4</color>
+    <color name="stage_stroke">#E1E5EB</color>
+
+    <color name="stroke">#E6E8EC</color>
+    <color name="stroke_slate">#E6E8EC</color>
+    <color name="stroke_light">#EEF0F3</color>
+    <color name="stroke_strong">#D2D7DF</color>
+    <color name="hairline">#EEF0F3</color>
+
+    <color name="text_primary">#0B0D10</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_muted">#8A919C</color>
+    <color name="text_on_accent">#FFFFFF</color>
+
+    <!-- Asosiy urg‘u: qora siyoh (neon emas) -->
+    <color name="accent">#111418</color>
+    <color name="accent_contrast">#FFFFFF</color>
+    <color name="accent_soft">#F0F2F5</color>
+    <color name="accent_soft_stroke">#E2E6EC</color>
+    <color name="ripple">#1F111418</color>
+
+    <!-- Pastki navigatsiya -->
+    <color name="nav_bg">#FFFFFFFF</color>
+    <color name="nav_stroke">#E6E8EC</color>
+    <color name="nav_selected">#111418</color>
+    <color name="nav_unselected">#8A919C</color>
+    <color name="nav_item_selected_bg">#F0F2F5</color>
+
+    <!-- Tema almashtirgichi -->
+    <color name="toggle_track">#F0F2F5</color>
+    <color name="toggle_stroke">#E2E6EC</color>
+    <color name="toggle_thumb">#111418</color>
+    <color name="toggle_icon_on">#FFFFFF</color>
+    <color name="toggle_icon_off">#8A919C</color>
+
+    <!-- Mantiqiy holatlar (faqat matn/ikonka uchun) -->
+    <color name="correct">#1F8A4C</color>
+    <color name="correct_soft">#EAF6EF</color>
+    <color name="correct_stroke">#B9E0C8</color>
+    <color name="wrong">#C64343</color>
+    <color name="wrong_soft">#FBEDED</color>
+    <color name="wrong_stroke">#F0C2C2</color>
+    <color name="warning">#946600</color>
+    <color name="warning_soft">#FBF4E4</color>
+    <color name="warning_stroke">#EBD7A4</color>
+
+    <!-- Logotip plitasi va 3D logotip (brend: krem plita, ko‘k va to‘q sariq belgi) -->
+    <color name="logo_tile_top">#FBF9F4</color>
+    <color name="logo_tile_bottom">#EFEADD</color>
+    <color name="logo_tile_stroke">#DDD5C3</color>
+    <color name="logo_cream">#F4F1E8</color>
+    <color name="logo_blue">#2749C4</color>
+    <color name="logo_orange">#E3613F</color>
+    <color name="logo_mark">#FFFFFFFF</color>
+    <color name="logo_line">#111418</color>
+    <color name="logo3d_back">#9A8E76</color>
+    <color name="logo3d_side">#C8BCA3</color>
+    <color name="logo3d_front">#F4F1E8</color>
+    <color name="logo3d_top">#FFFDF8</color>
+    <color name="logo3d_mark">#2749C4</color>
+    <color name="logo3d_highlight">#D9FFFFFF</color>
+    <color name="logo3d_shadow">#4D000000</color>
+
+    <!-- Swipe/blur o‘tishlari uchun parda -->
+    <color name="blur_scrim">#FF282C34</color>
+    <color name="avatar_bg">#F4F1E8</color>
+
+    <color name="progress_track">#E8EBEF</color>
+    <color name="progress_fill">#111418</color>
+    <color name="progress_fill_soft">#4B5563</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>

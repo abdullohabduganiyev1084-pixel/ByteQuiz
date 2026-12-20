@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screenMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/app_bg"
+    android:orientation="vertical"
+    android:visibility="gone">
+
+    <com.example.bytequiz.SwipeTabHost
+        android:id="@+id/tabHost"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <include layout="@layout/tab_home" />
+
+        <include layout="@layout/tab_tests" />
+
+        <include layout="@layout/tab_natija" />
+
+        <include layout="@layout/tab_profile" />
+    </com.example.bytequiz.SwipeTabHost>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="14dp"
+        android:paddingTop="4dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="8dp">
+
+        <FrameLayout
+            android:id="@+id/bottomNav"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:background="@drawable/bg_bottom_nav"
+            android:elevation="10dp"
+            android:padding="5dp">
+
+            <View
+                android:id="@+id/navIndicator"
+                android:layout_width="24dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_nav_indicator"
+                android:importantForAccessibility="no" />
+
+            <LinearLayout
+                android:id="@+id/navRow"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/navHome"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:contentDescription="HOME bo‘limi"
+                    android:focusable="true"
+                    android:foreground="@drawable/ripple_nav_item"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:duplicateParentState="true"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_nav_home"
+                        android:tint="@color/nav_item_color" />
+
+                    <TextView
+                        android:duplicateParentState="true"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:includeFontPadding="false"
+                        android:letterSpacing="0.04"
+                        android:text="HOME"
+                        android:textColor="@color/nav_item_color"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/navTests"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:contentDescription="TESTS bo‘limi"
+                    android:focusable="true"
+                    android:foreground="@drawable/ripple_nav_item"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:duplicateParentState="true"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_nav_tests"
+                        android:tint="@color/nav_item_color" />
+
+                    <TextView
+                        android:duplicateParentState="true"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:includeFontPadding="false"
+                        android:letterSpacing="0.04"
+                        android:text="TESTS"
+                        android:textColor="@color/nav_item_color"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/navNatija"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:contentDescription="NATIJA bo‘limi"
+                    android:focusable="true"
+                    android:foreground="@drawable/ripple_nav_item"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:duplicateParentState="true"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_nav_result"
+                        android:tint="@color/nav_item_color" />
+
+                    <TextView
+                        android:duplicateParentState="true"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:includeFontPadding="false"
+                        android:letterSpacing="0.04"
+                        android:text="NATIJA"
+                        android:textColor="@color/nav_item_color"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/navProfile"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:clickable="true"
+                    android:contentDescription="PROFILE bo‘limi"
+                    android:focusable="true"
+                    android:foreground="@drawable/ripple_nav_item"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:duplicateParentState="true"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_nav_profile"
+                        android:tint="@color/nav_item_color" />
+
+                    <TextView
+                        android:duplicateParentState="true"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="3dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:includeFontPadding="false"
+                        android:letterSpacing="0.04"
+                        android:text="PROFILE"
+                        android:textColor="@color/nav_item_color"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </FrameLayout>
+</LinearLayout>
